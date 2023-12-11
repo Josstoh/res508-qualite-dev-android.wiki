@@ -10,7 +10,6 @@ Cours RES508 - Qualité de développement Android
 
 
 # Première application Android :
-
-[Uploading Qualité dev Android - 3 - Créer sa première application Android.pptx…]()
+[Qualité dev Android - 3 - Créer sa première application Android.pptx](https://github.com/Josstoh/res508-qualite-dev-android/files/13635458/Qualite.dev.Android.-.3.-.Creer.sa.premiere.application.Android.pptx)
 
 [Installation Android Studio](https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app?hl=fr#0)
